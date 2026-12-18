@@ -23,12 +23,8 @@ Extract, pass to beautiful soup and then to dict.
 8 - Price Parser (typing, functools and decimal, theme : Parsing) :
 Convert any number type to a price, formated in any way you want, custom currencies or custom formatting, no external libraries used for the formatting!
 
-TODOl
-Price Unparser.
-Price Extractor.
-Price Varieties.
-Price Data.
-Currsed.
-Currsed Uses.
-Roblox People Model v2.
-Scratch to Turbo Warp v2.
+9 - Price Unparser (Modules: typing, functools, re; Theme: Parsing) :
+Convert price bacl to basic number type (float, int, etc), also, purify it's thousands.
+
+10 - CURRSED (Modules: typing, functools, re, collections.abc; Theme: Parsing; Complete Project) :
+Bidirectional conversion between numeric values (int | float) and formatted currency strings, read documentation for more info ().
